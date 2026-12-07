@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/react-native/deepagents, found by following each page verbatim in this harness and run on an Android emulator (API 36); statuses not yet re-probed in this repo.
 
-Stack: `@copilotkit/react-native` 1.90.2, `@copilotkit/runtime` 1.90.2, `@ag-ui/client` 1.0.5, `@ag-ui/langgraph` 0.0.46, React Native 0.88.1 (React Native CLI), React 19.3.0, Expo 58.0.26 (Expo modules), `react-native-streamdown` 0.3.0, `react-native-worklets` 0.14.0, `@babel/core` / `@babel/traverse` pinned 7.29.13 / 7.29.14 · `deepagents` 0.7.43, `copilotkit` 0.1.97, `langchain` 1.5.2, `langchain-openai` 1.8.5, `langgraph` 1.2.24, `langgraph-cli` 0.4.44 (`langgraph dev`) · Node 26.7.0, npm 12, Python 3.13 · Android emulator API 36 (x86_64) · Microsoft Windows 11 Pro · docs snapshot 2026-11-30.
+Stack: `@copilotkit/react-native` 1.91.0, `@copilotkit/runtime` 1.91.0 (npm latest, CI 2026-12-07), `@ag-ui/client` 1.0.5, `@ag-ui/langgraph` 0.0.47, React Native 0.88.1 (React Native CLI), React 19.3.0, Expo 58.0.26 (Expo modules), `react-native-streamdown` 0.3.0, `react-native-worklets` 0.14.1, `@babel/core` / `@babel/traverse` pinned 7.29.13 / 7.29.14 · `deepagents` 0.7.45, `copilotkit` 0.1.97, `langchain` 1.5.2, `langchain-openai` 1.8.7, `langgraph` 1.2.25, `langgraph-cli` 0.4.45 (`langgraph dev`) · Node 26.7.0, npm 12, Python 3.13 · Android emulator API 36 (x86_64) · Microsoft Windows 11 Pro · docs snapshot 2026-11-30.
 
 ### [Quickstart](https://docs.copilotkit.ai/react-native/deepagents)
 

@@ -71,6 +71,10 @@
   },
   {
    "at": "+",
+   "text": "It's been flagged before, umm, so on this page the picker part is what you can actually follow on React Native."
+  },
+  {
+   "at": "+",
    "text": "So that part could use a React Native version, that's all for this one."
   }
  ],

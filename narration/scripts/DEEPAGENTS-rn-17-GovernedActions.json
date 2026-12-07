@@ -71,6 +71,14 @@
   },
   {
    "at": "+",
+   "text": "So, umm, the approval part is fine, it's just the interrupt half of the page that doesn't match this framework."
+  },
+  {
+   "at": "+",
+   "text": "A Deep Agents version of that server code would fix it, uh, the client side could stay the same."
+  },
+  {
+   "at": "+",
    "text": "Just something to tidy up, please have a look."
   }
  ],

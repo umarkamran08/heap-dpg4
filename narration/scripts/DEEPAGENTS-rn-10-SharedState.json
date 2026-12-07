@@ -55,7 +55,19 @@
   },
   {
    "at": "+",
-   "text": "So yeah, that one needs looking at."
+   "text": "And the recorder flags it too, umm, this terminal is just the take saying the note never showed up on the card."
+  },
+  {
+   "at": "+",
+   "text": "Which is exactly the problem, the chat says it'll remember, but, uh, there's no shared state behind it, nothing ever lands in the notes."
+  },
+  {
+   "at": "+",
+   "text": "It's been reported before, and it's still the same today."
+  },
+  {
+   "at": "+",
+   "text": "So yeah, that one needs looking at, umm, the page should give a Deep Agents agent that actually writes the notes."
   }
  ],
  "page": "shared-state"

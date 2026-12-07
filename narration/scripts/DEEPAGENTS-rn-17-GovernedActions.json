@@ -3,79 +3,27 @@
  "segments": [
   {
    "at": "doc",
-   "text": "This is the governed actions page for Deep Agents on React Native, and, uh, there's a known issue to point out."
-  },
-  {
-   "at": "+",
-   "text": "The approval card with use human in the loop is fine, but the interrupt path, umm, only has LangChain Python server code, nothing for Deep Agents."
-  },
-  {
-   "at": "+",
-   "text": "So if you want that path, you're kind of on your own."
+   "text": "This is the governed actions page for Deep Agents on React Native, and, uh, there's a small issue to report."
   },
   {
    "at": "ide",
-   "text": "So here's the project, the governed action tool from the page."
-  },
-  {
-   "at": "+",
-   "text": "And the approval card it renders, umm, copied in as the page has it."
-  },
-  {
-   "at": "versions",
-   "text": "These are the versions it installed today."
+   "text": "So here's the project, the page's code copied in."
   },
   {
    "at": "demo",
    "text": "Ok, let's run this one."
   },
   {
-   "at": "action",
-   "text": "So the app's on the governed actions screen, umm, just the chat for now, the approval card comes up when the agent wants to act."
-  },
-  {
    "at": "action#2",
-   "text": "I'm asking it to email Alex that the launch is Friday, and, uh, to get my approval first."
+   "text": "I'm asking it to email Alex, and to check with me first."
   },
   {
    "at": "sent",
    "text": "Right, it's going."
   },
   {
-   "at": "waiting",
-   "text": "Hmm, give it a moment."
-  },
-  {
    "at": "result",
-   "text": "And there's the approval card, user approval required, so the main bit works."
-  },
-  {
-   "at": "+",
-   "text": "I'll scroll down a little so the buttons are in view, umm, approve and reject."
-  },
-  {
-   "at": "+",
-   "text": "And I'm going to reject this one, just to see the agent respect that."
-  },
-  {
-   "at": "+",
-   "text": "Ok, so it waits for me and then goes on from there, uh, that's what the page describes for the card."
-  },
-  {
-   "at": "+",
-   "text": "The issue is the interrupt example further down the page, it's LangChain Python server code, umm, not Deep Agents, so a reader here has to work out the Deep Agents version on their own."
-  },
-  {
-   "at": "+",
-   "text": "That's been reported already, and it's still the same today."
-  },
-  {
-   "at": "+",
-   "text": "So, umm, the approval part is fine, it's just the interrupt half of the page that doesn't match this framework."
-  },
-  {
-   "at": "+",
-   "text": "A Deep Agents version of that server code would fix it, uh, the client side could stay the same."
+   "text": "The approval card does show up, so the main bit works, but the interrupt example on the page is LangChain Python server code, not Deep Agents."
   },
   {
    "at": "+",

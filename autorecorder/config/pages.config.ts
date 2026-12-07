@@ -111,7 +111,6 @@ export const PAGES = definePages([
     extraTabs: [
       { filePath: 'backend/shared_state.py', startLine: 1, endLine: 26 },
     ],
-    findingFlow: 'v2', // AUTORECORDER §2c: v2 finding flow (rollout 2026-12-07)
     prompt: 'Remember that I like hiking.',
   },
   {
@@ -181,7 +180,6 @@ export const PAGES = definePages([
     extraTabs: [
       { filePath: 'MyCopilotApp/pages/governed-actions/src/GovernedActionCard.tsx', startLine: 1, endLine: 56 },
     ],
-    findingFlow: 'v2', // AUTORECORDER §2c: v2 finding flow (rollout 2026-12-07)
     prompt: 'Send an email to alex@example.com saying the launch moved to Friday. Ask for my approval first.',
   },
   {

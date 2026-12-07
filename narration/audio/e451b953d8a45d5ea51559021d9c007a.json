@@ -1,0 +1,9 @@
+{
+ "text": "The page walks you through the app and the runtime, but, uh, if you look at the code it gives, there's only the built-in agent with an OpenAI model.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.356,
+ "file": "e451b953d8a45d5ea51559021d9c007a.mp3",
+ "clip": "DEEPAGENTS-rn-01-Quickstart",
+ "at": "+"
+}

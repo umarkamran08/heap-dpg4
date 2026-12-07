@@ -1,0 +1,9 @@
+{
+ "text": "The page says the notes card should show the notes the agent writes, but, umm, the Deep Agents code here never writes any notes.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.195,
+ "file": "75331335a90c4180d7531c15c159915c.mp3",
+ "clip": "DEEPAGENTS-rn-10-SharedState",
+ "at": "+"
+}

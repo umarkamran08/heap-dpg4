@@ -1,0 +1,9 @@
+{
+ "text": "And the agent file, umm, same as the doc, with just that language field.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.805,
+ "file": "5e7ba00cecc20e66891f9f088ff41f94.mp3",
+ "clip": "DEEPAGENTS-rn-10-SharedState",
+ "at": "+"
+}

@@ -16,6 +16,7 @@ import { type ActionContext, type PageActionHandler, type PageRecordConfig } fro
 import { humanClick, humanGlide, sleep } from '../core/overlays/cursor';
 import { checkpoint, mark } from '../core/timeline';
 import { voiceGate, voiceHoldMs } from '../core/voice';
+import { isFlowV2, V2_TIMING } from '../core/finding-flow';
 import { registerDocEvidence } from '../core/doc-evidence';
 import { loadFindings } from '../core/findings';
 import {
@@ -456,7 +457,8 @@ export async function runAndroidChat(page: Page | null, config: Pick<PageRecordC
     while (Date.now() - t0 < timeoutMs) {
       // VOICE §4: one `waiting` mark ~8 s after the send, only while no reply has been seen. The gate can wait for
       // the `sent` line; the screen is checked again after it so `waiting` never plays over a visible reply.
-      if (page && sentMarkAt && !replySeenAt && !waitingMarked && Date.now() - sentMarkAt >= 8000) {
+      // v2 (AUTORECORDER §2c): ~7 s instead of 8 s, so the line covers more of the wait.
+      if (page && sentMarkAt && !replySeenAt && !waitingMarked && Date.now() - sentMarkAt >= (isFlowV2() ? V2_TIMING.waitingAfterMs : 8000)) {
         waitingMarked = true;
         await voiceGate('waiting');
         nodesNow = dump().nodes;
@@ -469,6 +471,11 @@ export async function runAndroidChat(page: Page | null, config: Pick<PageRecordC
       }
       const now = JSON.stringify(texts(nodesNow));
       if (now !== last) { last = now; stableSince = Date.now(); }
+      // v2 (AUTORECORDER §2c): once a reply is on screen it only has to stay still ~3.5 s, and the poll stops
+      // while ~9 s of the `result` lines are left at the latest, so the checks below run under the voice.
+      else if (page && isFlowV2() && replySeenAt) {
+        if (Date.now() - stableSince >= V2_TIMING.rnSettleMs || voiceHoldMs('result') < 9000) break;
+      }
       // Settle: visible text stops changing for settleMs (after a reply: until streaming ends), or the timeout.
       else if (Date.now() - stableSince >= settleMs) break;
     }
@@ -520,7 +527,8 @@ export async function runAndroidChat(page: Page | null, config: Pick<PageRecordC
       if (!hit) ctx.fail(`The page's result never showed: no "${cfg.expect}" on screen`);
     }
     // The demo stays up until the `result` line (and its `+` lines) ended, then the take goes on.
-    if (page) await sleep(Math.max(1500, voiceHoldMs('result')));
+    // v2: only the line's hold, no fixed minimum.
+    if (page) await sleep(isFlowV2() ? voiceHoldMs('result') : Math.max(1500, voiceHoldMs('result')));
     return { texts: finalTexts, fresh, redbox: red, alive, sent };
   });
 }

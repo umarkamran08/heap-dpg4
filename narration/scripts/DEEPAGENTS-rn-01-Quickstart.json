@@ -3,31 +3,63 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so, this is the quickstart for Deep Agents on React Native, there's a small issue here I want to show."
+   "text": "Ok so, this is the quickstart for Deep Agents on React Native, and umm, there's an issue here that's already been reported."
+  },
+  {
+   "at": "+",
+   "text": "The page walks you through the app and the runtime, but, uh, if you look at the code it gives, there's only the built-in agent with an OpenAI model."
+  },
+  {
+   "at": "+",
+   "text": "There's no Deep Agents setup anywhere on this page."
   },
   {
    "at": "ide",
-   "text": "This is the app, umm, the code is copied straight from the quickstart."
+   "text": "So this is my app, the package file and the entry file are straight from the quickstart."
+  },
+  {
+   "at": "+",
+   "text": "Then the runtime server, umm, which just has that built-in agent in it."
+  },
+  {
+   "at": "+",
+   "text": "And the app and the chat screen, both copied as the page has them."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
-   "text": "Let's start it on the emulator."
+   "text": "Ok, let's start it on the emulator."
+  },
+  {
+   "at": "action",
+   "text": "So the app's open on the quickstart screen, umm, it's just the chat from the page with the message box at the bottom."
   },
   {
    "at": "action#2",
-   "text": "Just asking it to say hello, nothing fancy."
+   "text": "I'm asking it what it can help with, so, uh, a Deep Agent should answer here."
   },
   {
    "at": "sent",
    "text": "Alright, sent."
   },
   {
+   "at": "waiting",
+   "text": "Hmm, give it a sec."
+  },
+  {
    "at": "result",
-   "text": "So it does answer, but that's the built-in agent talking, the page never sets up a Deep Agents agent at all."
+   "text": "So it does answer, but that's the built-in OpenAI agent talking, not a Deep Agent."
   },
   {
    "at": "+",
-   "text": "Worth a look when you get a chance."
+   "text": "The page never sets up a Deep Agents agent at all, so, umm, you don't really get what the quickstart promises."
+  },
+  {
+   "at": "+",
+   "text": "Anyway, worth a look when you get a chance."
   }
  ],
  "page": "quickstart"

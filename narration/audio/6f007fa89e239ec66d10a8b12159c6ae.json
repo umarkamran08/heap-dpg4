@@ -1,0 +1,9 @@
+{
+ "text": "Ok so the app's on the human in the loop screen, umm, just the chat for now, the picker shows up once the agent asks.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.081,
+ "file": "6f007fa89e239ec66d10a8b12159c6ae.mp3",
+ "clip": "DEEPAGENTS-rn-14-HumanInTheLoop",
+ "at": "action"
+}

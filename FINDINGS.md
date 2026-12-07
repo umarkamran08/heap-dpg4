@@ -43,7 +43,7 @@ Stack: `@copilotkit/react-native` 1.91.0, `@copilotkit/runtime` 1.91.0 (npm late
 
 **#2** The frontend renders a `researcher` agent's `status`, `draft`, `completed` and `total`, but the page never gives that agent: its only Deep Agent is the Shared State `language` agent (`LanguageStateMiddleware`, `expose_state=["language"]`), which writes none of those keys.
 - **Doc:** "To check it, ask the researcher agent to write a report. The status line and the counter change while the agent runs, and the draft grows as the agent updates `draft` in its state."
-- **Result:** the agent writes the report in the chat, `ResearchProgress` stays at "Idle" / "0 of ? complete". The harness registers the page's agent as `researcher` (`CHANGED:` wiring in `MyCopilotApp/runtime/pages-server.ts`).
+- **Harness:** registers the page's agent as `researcher` (`CHANGED:` wiring in `MyCopilotApp/runtime/pages-server.ts`).
 
 ### [Shared State](https://docs.copilotkit.ai/react-native/deepagents/shared-state)
 
@@ -58,7 +58,6 @@ Stack: `@copilotkit/react-native` 1.91.0, `@copilotkit/runtime` 1.91.0 (npm late
 
 **#4** The page's Deep Agent streams `report_research_progress.searches` into the `searches` key, but the React Native `DocumentView` reads `agent.state.document`; the `document` / `write_document` sample the frontend matches is marked "Not available for Langchain DeepAgents yet".
 - **Doc:** "Ask the agent to write a short poem. The `document` text grows on your screen while the agent writes."
-- **Result:** nothing streams into `DocumentView`; the poem only appears as a chat reply.
 
 ### [Agent Read-Only Context](https://docs.copilotkit.ai/react-native/deepagents/shared-state/agent-readonly)
 
@@ -77,7 +76,7 @@ Stack: `@copilotkit/react-native` 1.91.0, `@copilotkit/runtime` 1.91.0 (npm late
 
 **#5** The React Native `MeetingChat` answers a `schedule_meeting` interrupt (topic, time slot), but that backend is marked "Not available for Langchain DeepAgents yet"; the page's only Deep Agent interrupts to ask for the agent's own name (`AgentNameMiddleware`).
 - **Doc:** "Ask the agent to book a call. The picker appears in the chat. Tap **Tomorrow at 09:00**, and the agent confirms the time."
-- **Result:** the picker ("Pick a time for a call") answers the name question; the chosen slot is stored as the agent's name and the agent never confirms a meeting time. The harness registers the page's agent as `gen-ui-interrupt` (`CHANGED:` wiring).
+- **Harness:** registers the page's agent as `gen-ui-interrupt` (`CHANGED:` wiring).
 
 ### [Headless Interrupts](https://docs.copilotkit.ai/react-native/deepagents/human-in-the-loop/headless)
 

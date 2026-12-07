@@ -400,7 +400,7 @@
     2
    ],
    "notes": [
-    "Issue: no researcher agent given; progress stays Idle."
+    "Issue: no researcher agent given."
    ],
    "block": null,
    "review": {
@@ -429,7 +429,6 @@
     ],
     "note": [
      "page says the status line and counter change while the researcher agent runs",
-     "stays idle, 0 of ? complete",
      "the page never gives a researcher agent"
     ]
    }
@@ -525,7 +524,7 @@
     4
    ],
    "notes": [
-    "Issue: agent streams searches, the view reads document; nothing streams."
+    "Issue: agent streams searches, the view reads document."
    ],
    "block": null,
    "review": {
@@ -554,7 +553,6 @@
     ],
     "note": [
      "document text should grow on screen while the agent writes",
-     "nothing streams, poem only in chat",
      "the matching backend is not available for deep agents"
     ]
    }
@@ -648,7 +646,7 @@
     5
    ],
    "notes": [
-    "Issue: meeting picker answers a name question; backend not available for Deep Agents."
+    "Issue: schedule_meeting backend not available for Deep Agents; the only agent asks for its own name."
    ],
    "block": null,
    "review": {
@@ -677,7 +675,6 @@
     ],
     "note": [
      "picker should book a call and the agent confirms the time",
-     "slot gets saved as the agent name, no confirmation",
      "the schedule meeting backend is not available for deep agents"
     ]
    }
@@ -724,7 +721,6 @@
     ],
     "note": [
      "slot buttons should book a call and resume the run",
-     "the slots do show up,but tapping one books nothing and the run doesnt go on",
      "no backend agent on the page for interrupt headless,u have to write ur own"
     ]
    }

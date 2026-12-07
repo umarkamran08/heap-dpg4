@@ -52,13 +52,6 @@ Stack: `@copilotkit/react-native` 1.90.2, `@copilotkit/runtime` 1.90.2, `@ag-ui/
 **#3** The React Native `NotesCard` renders `state.notes`, but the page's Deep Agent only declares and exposes `language` and has no tool or step that writes `notes`; the code that reads and writes `language` is web code (`ui/app/page.tsx`, `@copilotkit/react-core/v2`, `<div>` / `<button>`), introduced with "Deep Agents has no live demo on this page yet".
 - **Result:** asked to remember something, the agent answers in the chat and `NotesCard` stays empty.
 
-### [Render agent state in your app](https://docs.copilotkit.ai/react-native/deepagents/shared-state/rendering-in-app)
-
-**Dev blockers**
-
-**#17** Already reported: the board state renders on screen, but the agent does not answer according to the state's attributes. The page gives no Deep Agents state setup; it only says "If the backend owns the initial state, define it in the shared-state setup for your framework."
-- **Result (previous run):** board renders and the agent replies; to re-check in this repo's first probe.
-
 ### [State Streaming](https://docs.copilotkit.ai/react-native/deepagents/shared-state/streaming)
 
 **Dev blockers**

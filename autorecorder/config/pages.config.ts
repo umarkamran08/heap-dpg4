@@ -119,7 +119,7 @@ export const PAGES = definePages([
     extraTabs: [
       { filePath: 'MyCopilotApp/pages/rendering-in-app/App.tsx', startLine: 1, endLine: 24 },
     ],
-    prompt: 'Which tasks on the board are done right now?', // the app toggles "Build a prototype" to done first (tools/probe-prompts.json before), so only the current board state gives the answer (finding #17)
+    prompt: 'Which tasks on the board are done right now?', // the app toggles "Build a prototype" to done first (tools/probe-prompts.json before), so only the current board state gives the answer
   },
   {
     id: 'state-streaming', name: 'State Streaming', videoName: 'StateStreaming',

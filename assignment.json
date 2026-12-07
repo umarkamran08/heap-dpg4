@@ -489,12 +489,10 @@
    "child": true,
    "docPath": "shared-state/rendering-in-app",
    "reachable": "sidebar",
-   "status": "⚠️",
-   "findings": [
-    17
-   ],
+   "status": "✅",
+   "findings": [],
    "notes": [
-    "Issue: state renders on screen, but the agent ignores the board state."
+    "Working (now working: the agent answers from the current board state)."
    ],
    "block": null,
    "review": {
@@ -509,24 +507,10 @@
      "text": null,
      "clip": "DEEPAGENTS-rn-11-RenderingInApp",
      "loom": "https://www.loom.com/share/1f36df03018e48e49fb919f728a4241a",
-     "narration": "narration/scripts/DEEPAGENTS-rn-11-RenderingInApp.json",
+     "narration": null,
      "filmed": "2026-12-04"
     }
-   ],
-   "finding": {
-    "level": 2,
-    "evidence": [
-     {
-      "text": "If the backend owns the initial state, define it in the shared-state setup for your framework.",
-      "caption": "No Deep Agents state setup for the board (FINDINGS.md #17)"
-     }
-    ],
-    "note": [
-     "board state renders on screen",
-     "asked what tasks are on the board,the answer doesnt go by the board",
-     "no deep agents state setup on the page"
-    ]
-   }
+   ]
   },
   {
    "id": "state-streaming",

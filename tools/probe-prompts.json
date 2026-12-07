@@ -77,11 +77,24 @@
     "expect": "• "
   },
   "rendering-in-app": {
-    "prompt": "What tasks are on the board right now?",
+    "prompt": "Which tasks on the board are done right now?",
     "tap": "↑",
     "input": "last",
     "hideKeyboardBeforeSend": true,
     "before": [
+      {
+        "waitfor": "Build a prototype",
+        "timeout": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "tap": "Build a prototype"
+      },
+      {
+        "wait": 3
+      },
       {
         "waitfor": "Ask the assistant",
         "timeout": 90

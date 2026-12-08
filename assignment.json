@@ -414,9 +414,9 @@
     {
      "text": null,
      "clip": "DEEPAGENTS-rn-09-StateRendering",
-     "loom": "https://www.loom.com/share/1e85000f3dcb4e67982c01f6d0184020",
+     "loom": "https://www.loom.com/share/3e0acbe03fb04328afd4464872b2e7e6",
      "narration": "narration/scripts/DEEPAGENTS-rn-09-StateRendering.json",
-     "filmed": "2026-12-07"
+     "filmed": "2026-12-08"
     }
    ],
    "finding": {
@@ -460,9 +460,9 @@
     {
      "text": null,
      "clip": "DEEPAGENTS-rn-10-SharedState",
-     "loom": "https://www.loom.com/share/ab538bb8f6b94cf397666e291ab36ac1",
+     "loom": "https://www.loom.com/share/44364e27e5864a178e101ec21f80fe20",
      "narration": "narration/scripts/DEEPAGENTS-rn-10-SharedState.json",
-     "filmed": "2026-12-07"
+     "filmed": "2026-12-08"
     }
    ],
    "finding": {
@@ -538,9 +538,9 @@
     {
      "text": null,
      "clip": "DEEPAGENTS-rn-12-StateStreaming",
-     "loom": "https://www.loom.com/share/fd628f620da74686a9d18cee41b8993b",
+     "loom": "https://www.loom.com/share/4e641c0ae6774d3084ef8601e31c8814",
      "narration": "narration/scripts/DEEPAGENTS-rn-12-StateStreaming.json",
-     "filmed": "2026-12-07"
+     "filmed": "2026-12-08"
     }
    ],
    "finding": {
@@ -660,9 +660,9 @@
     {
      "text": null,
      "clip": "DEEPAGENTS-rn-15-UseInterrupt",
-     "loom": "https://www.loom.com/share/c759fa166369458e8de56d35b849fb4a",
+     "loom": "https://www.loom.com/share/02e969f1edef431087f9dbf65125c76e",
      "narration": "narration/scripts/DEEPAGENTS-rn-15-UseInterrupt.json",
-     "filmed": "2026-12-07"
+     "filmed": "2026-12-08"
     }
    ],
    "finding": {
@@ -706,9 +706,9 @@
     {
      "text": null,
      "clip": "DEEPAGENTS-rn-16-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/98847562b688461f9445d5849baa81bd",
+     "loom": "https://www.loom.com/share/5ed7a40e3ccf47bca9c3408a63101d80",
      "narration": "narration/scripts/DEEPAGENTS-rn-16-HeadlessInterrupts.json",
-     "filmed": "2026-12-07"
+     "filmed": "2026-12-08"
     }
    ],
    "finding": {
@@ -752,9 +752,9 @@
     {
      "text": null,
      "clip": "DEEPAGENTS-rn-17-GovernedActions",
-     "loom": "https://www.loom.com/share/48e865b39a304685acff4587ad98307c",
+     "loom": "https://www.loom.com/share/83d81638c7f346108b23db57587f3d38",
      "narration": "narration/scripts/DEEPAGENTS-rn-17-GovernedActions.json",
-     "filmed": "2026-12-07"
+     "filmed": "2026-12-08"
     }
    ],
    "finding": {

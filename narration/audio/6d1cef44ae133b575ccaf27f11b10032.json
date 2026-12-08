@@ -1,0 +1,9 @@
+{
+ "text": "Which is exactly the problem, the chat says it'll remember, but, uh, there's no shared state behind it, nothing ever lands in the notes.",
+ "model": "s2.1-pro-free",
+ "refSha256": "73f31de31c9b70eab35767550cdc1052f9487bdd5951c69a3619e53d653f8710",
+ "duration": 8.638,
+ "file": "6d1cef44ae133b575ccaf27f11b10032.mp3",
+ "clip": "DEEPAGENTS-rn-10-SharedState",
+ "at": "+"
+}

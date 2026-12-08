@@ -1,0 +1,9 @@
+{
+ "text": "These are the versions it installed today.",
+ "model": "s2.1-pro-free",
+ "refSha256": "73f31de31c9b70eab35767550cdc1052f9487bdd5951c69a3619e53d653f8710",
+ "duration": 2.415,
+ "file": "218e2e5c38de0dca269f77bb10dc9838.mp3",
+ "clip": "DEEPAGENTS-rn-10-SharedState",
+ "at": "versions"
+}

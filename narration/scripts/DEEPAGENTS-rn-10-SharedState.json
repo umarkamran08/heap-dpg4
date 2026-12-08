@@ -3,31 +3,67 @@
  "segments": [
   {
    "at": "doc",
-   "text": "So this one's the shared state page, Deep Agents on React Native, and uh, it's not doing what it says."
+   "text": "So this one's the shared state page, Deep Agents on React Native, and uh, it's not doing what it says, this was reported already."
+  },
+  {
+   "at": "+",
+   "text": "The page says the notes card should show the notes the agent writes, but, umm, the Deep Agents code here never writes any notes."
+  },
+  {
+   "at": "+",
+   "text": "It only exposes a language setting, nothing else."
   },
   {
    "at": "ide",
-   "text": "Here's my project, the page's code is in as written."
+   "text": "Here's my project, the notes card from the page is in as written."
+  },
+  {
+   "at": "+",
+   "text": "And the agent file, umm, same as the doc, with just that language field."
+  },
+  {
+   "at": "versions",
+   "text": "These are the versions it installed today."
   },
   {
    "at": "demo",
    "text": "Ok, let's try it out."
   },
   {
+   "at": "action",
+   "text": "So the app's on the shared state screen, the notes card up top, empty for now, and, uh, the chat under it."
+  },
+  {
    "at": "action#2",
-   "text": "I'm telling it I love hiking, so it should save that as a note."
+   "text": "I'm telling it to remember that I love hiking, so that should show up as a note on the card."
   },
   {
    "at": "sent",
    "text": "Ok, it's thinking."
   },
   {
+   "at": "waiting",
+   "text": "Still going."
+  },
+  {
    "at": "result",
-   "text": "And, umm, it answers in the chat, but no note shows up above it, there's just the button."
+   "text": "And, umm, it answers in the chat, but the card stays empty, no note shows up."
   },
   {
    "at": "+",
-   "text": "So yeah, that one needs looking at."
+   "text": "Nothing in the agent writes notes, so the card has nothing to show, you'd have to build that part yourself."
+  },
+  {
+   "at": "+",
+   "text": "Which is exactly the problem, the chat says it'll remember, but, uh, there's no shared state behind it, nothing ever lands in the notes."
+  },
+  {
+   "at": "+",
+   "text": "It's been reported before, and it's still the same today."
+  },
+  {
+   "at": "+",
+   "text": "So yeah, that one needs looking at, umm, the page should give a Deep Agents agent that actually writes the notes."
   }
  ],
  "page": "shared-state"

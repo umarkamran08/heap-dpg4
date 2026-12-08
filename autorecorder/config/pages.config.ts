@@ -95,6 +95,7 @@ export const PAGES = definePages([
   },
   {
     id: 'state-rendering', name: 'State Rendering', videoName: 'StateRendering',
+    findingFlow: 'v2', // AUTORECORDER §2c: v2 finding flow (rollout 2026-12-08)
     shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only
     docPath: 'generative-ui/state-rendering', route: '?page=state-rendering',
     ideFile: 'MyCopilotApp/pages/state-rendering/src/ResearchProgress.tsx', startLine: 1, endLine: 29,
@@ -106,6 +107,7 @@ export const PAGES = definePages([
   },
   {
     id: 'shared-state', name: 'Shared State', videoName: 'SharedState',
+    findingFlow: 'v2', // AUTORECORDER §2c: v2 finding flow (rollout 2026-12-08)
     docPath: 'shared-state', route: '?page=shared-state',
     ideFile: 'MyCopilotApp/pages/shared-state/src/NotesCard.tsx', startLine: 1, endLine: 34,
     extraTabs: [
@@ -124,6 +126,7 @@ export const PAGES = definePages([
   },
   {
     id: 'state-streaming', name: 'State Streaming', videoName: 'StateStreaming',
+    findingFlow: 'v2', // AUTORECORDER §2c: v2 finding flow (rollout 2026-12-08)
     shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only
     docPath: 'shared-state/streaming', route: '?page=state-streaming',
     ideFile: 'MyCopilotApp/pages/state-streaming/src/DocumentView.tsx', startLine: 1, endLine: 19,
@@ -153,6 +156,7 @@ export const PAGES = definePages([
   },
   {
     id: 'use-interrupt', name: 'Pausing the Agent for Input', videoName: 'UseInterrupt',
+    findingFlow: 'v2', // AUTORECORDER §2c: v2 finding flow (rollout 2026-12-08)
     shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only
     docPath: 'human-in-the-loop/useInterrupt', route: '?page=use-interrupt',
     ideFile: 'MyCopilotApp/pages/use-interrupt/src/MeetingChat.tsx', startLine: 1, endLine: 39,
@@ -164,6 +168,7 @@ export const PAGES = definePages([
   },
   {
     id: 'headless-interrupts', name: 'Headless Interrupts', videoName: 'HeadlessInterrupts',
+    findingFlow: 'v2', // AUTORECORDER §2c: v2 finding flow (rollout 2026-12-08)
     shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only
     docPath: 'human-in-the-loop/headless', route: '?page=headless-interrupts',
     ideFile: 'MyCopilotApp/pages/headless-interrupts/src/HeadlessInterruptPanel.tsx', startLine: 1, endLine: 45,
@@ -175,6 +180,7 @@ export const PAGES = definePages([
   },
   {
     id: 'governed-actions', name: 'Governed Action Approval UI', videoName: 'GovernedActions',
+    findingFlow: 'v2', // AUTORECORDER §2c: v2 finding flow (rollout 2026-12-08)
     docPath: 'human-in-the-loop/governed-actions', route: '?page=governed-actions',
     ideFile: 'MyCopilotApp/pages/governed-actions/src/GovernedActionTool.tsx', startLine: 1, endLine: 37,
     extraTabs: [

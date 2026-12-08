@@ -1,0 +1,9 @@
+{
+ "text": "Ok, let's try it out.",
+ "model": "s2.1-pro-free",
+ "refSha256": "73f31de31c9b70eab35767550cdc1052f9487bdd5951c69a3619e53d653f8710",
+ "duration": 2.229,
+ "file": "eee0f14e3be99f092298b5f0d92e67de.mp3",
+ "clip": "DEEPAGENTS-rn-10-SharedState",
+ "at": "demo"
+}

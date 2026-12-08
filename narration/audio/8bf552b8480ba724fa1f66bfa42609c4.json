@@ -1,0 +1,9 @@
+{
+ "text": "It's been reported before, and it's still the same today.",
+ "model": "s2.1-pro-free",
+ "refSha256": "73f31de31c9b70eab35767550cdc1052f9487bdd5951c69a3619e53d653f8710",
+ "duration": 3.529,
+ "file": "8bf552b8480ba724fa1f66bfa42609c4.mp3",
+ "clip": "DEEPAGENTS-rn-10-SharedState",
+ "at": "+"
+}

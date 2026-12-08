@@ -1,0 +1,9 @@
+{
+ "text": "So the agent part, the one with the schedule meeting tool, uh, says it's not available for Deep Agents yet.",
+ "model": "s2.1-pro-free",
+ "refSha256": "73f31de31c9b70eab35767550cdc1052f9487bdd5951c69a3619e53d653f8710",
+ "duration": 7.152,
+ "file": "bf4cfa81c5321f1d8d1c2fe4054bab78.mp3",
+ "clip": "DEEPAGENTS-rn-15-UseInterrupt",
+ "at": "evidence"
+}

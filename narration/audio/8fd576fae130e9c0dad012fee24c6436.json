@@ -1,0 +1,9 @@
+{
+ "text": "Ok, let's run this one.",
+ "model": "s2.1-pro-free",
+ "refSha256": "73f31de31c9b70eab35767550cdc1052f9487bdd5951c69a3619e53d653f8710",
+ "duration": 1.95,
+ "file": "8fd576fae130e9c0dad012fee24c6436.mp3",
+ "clip": "DEEPAGENTS-rn-17-GovernedActions",
+ "at": "demo"
+}

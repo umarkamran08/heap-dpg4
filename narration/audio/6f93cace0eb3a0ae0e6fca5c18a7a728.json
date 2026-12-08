@@ -1,0 +1,9 @@
+{
+ "text": "Ok, it's thinking.",
+ "model": "s2.1-pro-free",
+ "refSha256": "73f31de31c9b70eab35767550cdc1052f9487bdd5951c69a3619e53d653f8710",
+ "duration": 2.136,
+ "file": "6f93cace0eb3a0ae0e6fca5c18a7a728.mp3",
+ "clip": "DEEPAGENTS-rn-10-SharedState",
+ "at": "sent"
+}

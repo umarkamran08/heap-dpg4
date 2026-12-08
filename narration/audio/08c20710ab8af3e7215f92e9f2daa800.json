@@ -1,0 +1,9 @@
+{
+ "text": "So a reader would have to write that whole agent themselves, it can't work as written.",
+ "model": "s2.1-pro-free",
+ "refSha256": "73f31de31c9b70eab35767550cdc1052f9487bdd5951c69a3619e53d653f8710",
+ "duration": 5.341,
+ "file": "08c20710ab8af3e7215f92e9f2daa800.mp3",
+ "clip": "DEEPAGENTS-rn-16-HeadlessInterrupts",
+ "at": "+"
+}

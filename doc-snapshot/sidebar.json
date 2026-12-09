@@ -1,6 +1,6 @@
 {
  "root": "react-native/deepagents",
- "savedAt": "2026-11-30",
+ "savedAt": "2026-12-09",
  "pages": [
   {
    "url": "/react-native/deepagents",
@@ -68,6 +68,21 @@
    "group": "Basics > Custom Look and Feel"
   },
   {
+   "url": "/react-native/deepagents/generative-ui/tool-based",
+   "name": "Components as Tools",
+   "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/react-native/deepagents/generative-ui/tool-rendering",
+   "name": "Tool Call Rendering",
+   "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/react-native/deepagents/generative-ui/state-rendering",
+   "name": "State Rendering",
+   "group": "Generative UI > Controlled"
+  },
+  {
    "url": "/react-native/deepagents/shared-state",
    "name": "Shared State",
    "group": "Interactivity > Shared state"
@@ -88,21 +103,6 @@
    "group": "Interactivity > Shared state"
   },
   {
-   "url": "/react-native/deepagents/generative-ui/tool-based",
-   "name": "Components as Tools",
-   "group": "Generative UI > Controlled"
-  },
-  {
-   "url": "/react-native/deepagents/generative-ui/tool-rendering",
-   "name": "Tool Call Rendering",
-   "group": "Generative UI > Controlled"
-  },
-  {
-   "url": "/react-native/deepagents/generative-ui/state-rendering",
-   "name": "State Rendering",
-   "group": "Generative UI > Controlled"
-  },
-  {
    "url": "/react-native/deepagents/human-in-the-loop",
    "name": "HITL Overview",
    "group": "Interactivity > Human-in-the-loop"
@@ -121,16 +121,6 @@
    "url": "/react-native/deepagents/human-in-the-loop/governed-actions",
    "name": "Governed Action Approval UI",
    "group": "Interactivity > Human-in-the-loop"
-  },
-  {
-   "url": "/react-native/deepagents/inspector",
-   "name": "Inspector",
-   "group": "Backend > Debugging"
-  },
-  {
-   "url": "/react-native/deepagents/vs-code-extension",
-   "name": "VS Code Extension",
-   "group": "Backend > Debugging"
   },
   {
    "url": "/react-native/deepagents/backend/copilot-runtime",
@@ -176,6 +166,16 @@
    "url": "/react-native/deepagents/runtime-server-adapter",
    "name": "Deploy to any runtime",
    "group": "Backend > Runtime"
+  },
+  {
+   "url": "/react-native/deepagents/inspector",
+   "name": "Inspector",
+   "group": "Backend > Debugging"
+  },
+  {
+   "url": "/react-native/deepagents/vs-code-extension",
+   "name": "VS Code Extension",
+   "group": "Backend > Debugging"
   }
  ]
 }

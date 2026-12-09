@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-02T11:45:13.121Z",
+  "checkedAt": "2026-12-09T07:33:20.131Z",
   "root": "react-native/deepagents",
-  "state": "clean",
+  "state": "drift",
   "unknown": [],
   "pages": [
     {
@@ -37,7 +37,7 @@
       "url": "https://docs.copilotkit.ai/react-native/deepagents/generative-ui",
       "tracked": true,
       "active": true,
-      "state": "no-snapshot"
+      "state": "same"
     },
     {
       "docPath": "generative-ui/state-rendering",
@@ -93,7 +93,13 @@
       "url": "https://docs.copilotkit.ai/react-native/deepagents/inspector",
       "tracked": true,
       "active": false,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "prose"
+      ],
+      "severity": "LOW",
+      "added": 11,
+      "removed": 6
     },
     {
       "docPath": "multi-agent/subagents",
@@ -170,7 +176,14 @@
       "url": "https://docs.copilotkit.ai/react-native/deepagents/webmcp",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "code",
+        "structure"
+      ],
+      "severity": "HIGH",
+      "added": 111,
+      "removed": 117
     }
   ],
   "sidebar": {
@@ -181,5 +194,16 @@
   "reach": [],
   "newPages": [],
   "deadLinks": [],
-  "held": []
+  "held": [
+    {
+      "docPath": "webmcp",
+      "ids": [],
+      "reasons": [
+        "HIGH code, structure (+111 / -117)"
+      ],
+      "labels": [
+        "WebMCP"
+      ]
+    }
+  ]
 }

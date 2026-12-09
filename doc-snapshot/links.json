@@ -1,6 +1,6 @@
 {
  "root": "react-native/deepagents",
- "savedAt": "2026-12-06",
+ "savedAt": "2026-12-09",
  "pages": {
   "/react-native/deepagents/webmcp": [
    "/react-native/deepagents/frontend-tools"
@@ -109,6 +109,7 @@
    "/react-native/deepagents/backend/copilot-runtime",
    "/react-native/deepagents/backend/runtime-endpoints",
    "/react-native/deepagents/frontend-tools",
+   "/react-native/deepagents/intelligence/learned-skills",
    "/react-native/deepagents/intelligence/overview",
    "/react-native/deepagents/intelligence/quickstart",
    "/react-native/deepagents/learning",

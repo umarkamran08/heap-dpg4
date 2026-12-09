@@ -33,7 +33,6 @@
    "/react-native/deepagents/multimodal-attachments",
    "/react-native/deepagents/quickstart"
   ],
-  "/react-native/deepagents/multimodal-attachments": [],
   "/react-native/deepagents/custom-look-and-feel/markdown": [
    "/react-native/deepagents/generative-ui/tool-rendering",
    "/react-native/deepagents/quickstart"
@@ -46,6 +45,7 @@
    "/react-native/deepagents/programmatic-control",
    "/react-native/deepagents/quickstart"
   ],
+  "/react-native/deepagents/multimodal-attachments": [],
   "/react-native/deepagents/generative-ui/tool-based": [
    "/react-native/deepagents/custom-look-and-feel/headless-ui",
    "/react-native/deepagents/generative-ui/tool-rendering",
@@ -105,6 +105,7 @@
    "/react-native/deepagents/backend/copilot-runtime",
    "/react-native/deepagents/backend/runtime-endpoints",
    "/react-native/deepagents/frontend-tools",
+   "/react-native/deepagents/intelligence/learned-skills",
    "/react-native/deepagents/intelligence/overview",
    "/react-native/deepagents/intelligence/quickstart",
    "/react-native/deepagents/learning",
@@ -120,8 +121,8 @@
   "/react-native/deepagents/runtime-server-adapter": [
    "/react-native/deepagents/intelligence/quickstart"
   ],
+  "/react-native/deepagents/telemetry": [],
   "/react-native/deepagents/community-frameworks": [],
-  "/react-native/deepagents/build-with-agents": [],
-  "/react-native/deepagents/telemetry": []
+  "/react-native/deepagents/build-with-agents": []
  }
 }

@@ -1,0 +1,11 @@
+{
+ "text": "The problem is this interrupt headless agent, uh, there's no backend code for it on the page.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.871,
+ "file": "319c60abf3334486f243a1dddb065155.mp3",
+ "clip": "DEEPAGENTS-rn-16-HeadlessInterrupts",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

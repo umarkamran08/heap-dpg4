@@ -1,22 +1,20 @@
 {
  "clip": "DEEPAGENTS-rn-15-UseInterrupt",
  "page": "use-interrupt",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, I'm on the pausing the agent for input page, Deep Agents on React Native, reporting an issue."
+   "text": "Okay, this is the Pausing the Agent for Input page, Deep Agents on React Native, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "So the agent part, the one with the schedule meeting tool, uh, says it's not available for Deep Agents yet."
+   "text": "This snippet uses a gen UI interrupt agent, and, uh, the code for it isn't available for Deep Agents."
   },
   {
    "at": "+",
-   "text": "No agent means nothing ever pauses, so the picker on the page has nothing to answer."
-  },
-  {
-   "at": "+",
-   "text": "Could you have a look at this one?"
+   "text": "So please add that agent. Thank you."
   }
  ]
 }

@@ -1,22 +1,20 @@
 {
  "clip": "DEEPAGENTS-rn-12-StateStreaming",
  "page": "state-streaming",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, state streaming page now, Deep Agents on React Native, and there's a problem here."
+   "text": "This is the State Streaming page, Deep Agents on React Native, and there's an issue I wanted to report."
   },
   {
    "at": "evidence",
-   "text": "Right where the backend should be, umm, it just says it's not available for Deep Agents yet."
+   "text": "So this snippet reads a document from the state, but, uh, the agent on this page only streams searches."
   },
   {
    "at": "+",
-   "text": "So there's no agent that streams the document, and the frontend has nothing to show."
-  },
-  {
-   "at": "+",
-   "text": "That one needs looking at."
+   "text": "Please make the two match. Thank you."
   }
  ]
 }

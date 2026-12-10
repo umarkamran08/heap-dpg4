@@ -1,61 +1,19 @@
 {
  "clip": "DEEPAGENTS-rn-10-SharedState",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "So this one's the shared state page, Deep Agents on React Native, and uh, it's not doing what it says, this was reported already."
+   "text": "This is the Shared State page, Deep Agents on React Native, and I'm reporting an issue."
+  },
+  {
+   "at": "evidence",
+   "text": "So this snippet shows notes from the agent, but, uh, the agent on this page never writes any notes."
   },
   {
    "at": "+",
-   "text": "The page says the notes card should show the notes the agent writes, but, umm, the Deep Agents code here never writes any notes."
-  },
-  {
-   "at": "+",
-   "text": "It only exposes a language setting, nothing else."
-  },
-  {
-   "at": "ide",
-   "text": "Here's my project, the notes card from the page is in as written."
-  },
-  {
-   "at": "+",
-   "text": "And the agent file, umm, same as the doc, with just that language field."
-  },
-  {
-   "at": "versions",
-   "text": "These are the versions it installed today."
-  },
-  {
-   "at": "demo",
-   "text": "Ok, let's try it out."
-  },
-  {
-   "at": "action",
-   "text": "So the app's on the shared state screen, the notes card up top, empty for now, and, uh, the chat under it."
-  },
-  {
-   "at": "action#2",
-   "text": "I'm telling it to remember that I love hiking, so that should show up as a note on the card."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's thinking."
-  },
-  {
-   "at": "waiting",
-   "text": "Still going."
-  },
-  {
-   "at": "result",
-   "text": "And, umm, it answers in the chat, but the card stays empty, no note shows up."
-  },
-  {
-   "at": "+",
-   "text": "Nothing in the agent writes notes, so the card has nothing to show, you'd have to build that part yourself."
-  },
-  {
-   "at": "+",
-   "text": "So yeah, that one needs looking at, umm, the page should give a Deep Agents agent that actually writes the notes."
+   "text": "Please add the code for that. Thank you."
   }
  ],
  "page": "shared-state"

@@ -147,8 +147,8 @@
     "level": 2,
     "evidence": [
      {
-      "text": "model: \"openai:gpt-6-luna\",",
-      "caption": "Only a built-in agent; no Deep Agent setup (FINDINGS.md #1)"
+      "text": "default: new BuiltInAgent({",
+      "caption": "Only the built-in agent; the Deep Agents setup is missing"
      }
     ],
     "note": [
@@ -423,8 +423,8 @@
     "level": 2,
     "evidence": [
      {
-      "text": "To check it, ask the researcher agent to write a report.",
-      "caption": "The page never gives the researcher agent (FINDINGS.md #2)"
+      "text": "agentId: \"researcher\",",
+      "caption": "The page never gives the researcher agent"
      }
     ],
     "note": [
@@ -469,8 +469,8 @@
     "level": 2,
     "evidence": [
      {
-      "text": "Deep Agents has no live demo on this page yet",
-      "caption": "No Deep Agents code writes notes (FINDINGS.md #3)"
+      "text": "notes?: string[];",
+      "caption": "The agent on the page never writes notes"
      }
     ],
     "note": [
@@ -547,8 +547,8 @@
     "level": 2,
     "evidence": [
      {
-      "text": "Not available for Langchain DeepAgents yet",
-      "caption": "Backend sample not available for Deep Agents (FINDINGS.md #4)"
+      "text": "(agent.state as { document?: string } | undefined)?.document ?? \"\"",
+      "caption": "Reads document; the Deep Agents agent streams searches"
      }
     ],
     "note": [
@@ -624,7 +624,7 @@
     "evidence": [
      {
       "text": "import { useInterrupt } from \"@copilotkit/react-core/v2\";",
-      "caption": "useInterrupt step is web React code (FINDINGS.md #12)"
+      "caption": "The useInterrupt example is web React code"
      }
     ],
     "note": [
@@ -669,8 +669,8 @@
     "level": 2,
     "evidence": [
      {
-      "text": "Not available for Langchain DeepAgents yet",
-      "caption": "schedule_meeting backend not available (FINDINGS.md #5)"
+      "text": "agentId: \"gen-ui-interrupt\",",
+      "caption": "The page gives no gen-ui-interrupt agent"
      }
     ],
     "note": [
@@ -716,7 +716,7 @@
     "evidence": [
      {
       "text": "agentId: \"interrupt-headless\"",
-      "caption": "The page gives no interrupt-headless agent (FINDINGS.md #16)"
+      "caption": "The page gives no interrupt-headless agent"
      }
     ],
     "note": [
@@ -761,8 +761,8 @@
     "level": 2,
     "evidence": [
      {
-      "text": "In a LangChain Python agent, the tool calls interrupt() with the action and checks the resume value:",
-      "caption": "Server example is LangChain Python, not Deep Agents (FINDINGS.md #14)"
+      "text": "from langchain_core.tools import tool\nfrom langgraph.types import interrupt",
+      "caption": "The only agent snippet is LangChain Python, not Deep Agents"
      }
     ],
     "note": [
@@ -779,10 +779,10 @@
    "child": false,
    "docPath": "webmcp",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "notes": [
-    "Note: the page says WebMCP registration is a no-op on React Native (no document.modelContext)."
+    "Note: page says it's not available on React Native (a no-op there)."
    ],
    "block": null,
    "review": {
@@ -802,7 +802,7 @@
    "child": false,
    "docPath": "multi-agent/subagents",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "notes": [
     "Note: page says \"Not available for Langchain DeepAgents yet\"."

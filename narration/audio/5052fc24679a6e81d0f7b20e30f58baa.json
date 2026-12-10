@@ -1,0 +1,11 @@
+{
+ "text": "The agent code here is, uh, for LangChain Python, it's not a Deep Agents one.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.2,
+ "file": "5052fc24679a6e81d0f7b20e30f58baa.mp3",
+ "clip": "DEEPAGENTS-rn-17-GovernedActions",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

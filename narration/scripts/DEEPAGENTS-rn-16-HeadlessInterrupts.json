@@ -1,22 +1,20 @@
 {
  "clip": "DEEPAGENTS-rn-16-HeadlessInterrupts",
  "page": "headless-interrupts",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the headless interrupts page for Deep Agents on React Native, and there's a problem with it."
+   "text": "I'm on the Headless Interrupts page, Deep Agents on React Native, and I wanted to report an issue."
   },
   {
    "at": "evidence",
-   "text": "The frontend points at an interrupt headless agent, but umm, the page never shows the backend for it."
+   "text": "The problem is this interrupt headless agent, uh, there's no backend code for it on the page."
   },
   {
    "at": "+",
-   "text": "So a reader would have to write that whole agent themselves, it can't work as written."
-  },
-  {
-   "at": "+",
-   "text": "Please take a look when you can."
+   "text": "So please add the code for it. Thank you."
   }
  ]
 }

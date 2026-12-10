@@ -1,81 +1,19 @@
 {
  "clip": "DEEPAGENTS-rn-14-HumanInTheLoop",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "So this is the human in the loop page for Deep Agents on React Native, umm, there's a known problem here."
+   "text": "I'm on the Human in the Loop page, Deep Agents on React Native, and I'm reporting an issue."
+  },
+  {
+   "at": "evidence",
+   "text": "This snippet, uh, it's React code for the web, it's not React Native."
   },
   {
    "at": "+",
-   "text": "The first part, use human in the loop, works fine, but further down, uh, the use interrupt step is web React code, an app page file with a form, not React Native."
-  },
-  {
-   "at": "+",
-   "text": "So that part you can't really use in this app."
-  },
-  {
-   "at": "ide",
-   "text": "Here's my project, the meeting approval component from the page."
-  },
-  {
-   "at": "+",
-   "text": "And the agent file, umm, copied in the same way."
-  },
-  {
-   "at": "versions",
-   "text": "And these are the versions it installed today."
-  },
-  {
-   "at": "demo",
-   "text": "Let's give it a run."
-  },
-  {
-   "at": "action",
-   "text": "Ok so the app's on the human in the loop screen, umm, just the chat for now, the picker shows up once the agent asks."
-  },
-  {
-   "at": "action#2",
-   "text": "I'm asking it to book a meeting with Alex about the launch, so, uh, it should ask me to pick a time."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's on it."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, taking a moment."
-  },
-  {
-   "at": "result",
-   "text": "And there's the time picker, so this part, the use human in the loop bit, works."
-  },
-  {
-   "at": "+",
-   "text": "I'll pick one of the slots, umm, Tuesday at nine sounds fine."
-  },
-  {
-   "at": "+",
-   "text": "Then the agent should pick that up and carry on with the booking, so, uh, let's give it a few seconds."
-  },
-  {
-   "at": "+",
-   "text": "Yeah, so the main flow on this page does what it says, you get a picker and the agent waits for you."
-  },
-  {
-   "at": "+",
-   "text": "The problem is just the other half of the page, the use interrupt step, which is written for web React, with a page file and a form, umm, so on React Native you'd have to rewrite that bit yourself."
-  },
-  {
-   "at": "+",
-   "text": "It's been flagged before, and, uh, it's still the same today."
-  },
-  {
-   "at": "+",
-   "text": "It's been flagged before, umm, so on this page the picker part is what you can actually follow on React Native."
-  },
-  {
-   "at": "+",
-   "text": "So that part could use a React Native version, that's all for this one."
+   "text": "So please add the React Native version. Thank you."
   }
  ],
  "page": "human-in-the-loop"

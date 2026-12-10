@@ -16,7 +16,7 @@ export const SKIP_RECORDING: Record<string, string> = {
 
 export const PAGES = definePages([
   {
-    id: 'quickstart', name: 'Quickstart', videoName: 'Quickstart',
+    id: 'quickstart', look: 'b', shape: 'doc', name: 'Quickstart', videoName: 'Quickstart',
     docPath: '', route: '?page=quickstart',
     ideFile: 'MyCopilotApp/package.json', startLine: 1, endLine: 64,
     extraTabs: [
@@ -94,7 +94,7 @@ export const PAGES = definePages([
     prompt: 'What is the weather in San Francisco?',
   },
   {
-    id: 'state-rendering', name: 'State Rendering', videoName: 'StateRendering',
+    id: 'state-rendering', look: 'b', name: 'State Rendering', videoName: 'StateRendering',
     findingFlow: 'v2', // AUTORECORDER §2c: v2 finding flow (rollout 2026-12-08)
     shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only
     docPath: 'generative-ui/state-rendering', route: '?page=state-rendering',
@@ -106,7 +106,7 @@ export const PAGES = definePages([
     prompt: 'Write a short report on electric cars.',
   },
   {
-    id: 'shared-state', name: 'Shared State', videoName: 'SharedState',
+    id: 'shared-state', look: 'b', shape: 'doc', name: 'Shared State', videoName: 'SharedState',
     findingFlow: 'v2', // AUTORECORDER §2c: v2 finding flow (rollout 2026-12-08)
     docPath: 'shared-state', route: '?page=shared-state',
     ideFile: 'MyCopilotApp/pages/shared-state/src/NotesCard.tsx', startLine: 1, endLine: 34,
@@ -125,7 +125,7 @@ export const PAGES = definePages([
     prompt: 'Which tasks on the board are done right now?', // the app toggles "Build a prototype" to done first (tools/probe-prompts.json before), so only the current board state gives the answer
   },
   {
-    id: 'state-streaming', name: 'State Streaming', videoName: 'StateStreaming',
+    id: 'state-streaming', look: 'b', name: 'State Streaming', videoName: 'StateStreaming',
     findingFlow: 'v2', // AUTORECORDER §2c: v2 finding flow (rollout 2026-12-08)
     shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only
     docPath: 'shared-state/streaming', route: '?page=state-streaming',
@@ -145,7 +145,7 @@ export const PAGES = definePages([
     prompt: 'What is my name?',
   },
   {
-    id: 'human-in-the-loop', name: 'HITL Overview', videoName: 'HumanInTheLoop',
+    id: 'human-in-the-loop', look: 'b', shape: 'doc', name: 'HITL Overview', videoName: 'HumanInTheLoop',
     docPath: 'human-in-the-loop', route: '?page=human-in-the-loop',
     ideFile: 'MyCopilotApp/pages/human-in-the-loop/src/MeetingApproval.tsx', startLine: 1, endLine: 44,
     extraTabs: [
@@ -155,7 +155,7 @@ export const PAGES = definePages([
     prompt: 'Book a meeting with Alex about the launch.',
   },
   {
-    id: 'use-interrupt', name: 'Pausing the Agent for Input', videoName: 'UseInterrupt',
+    id: 'use-interrupt', look: 'b', name: 'Pausing the Agent for Input', videoName: 'UseInterrupt',
     findingFlow: 'v2', // AUTORECORDER §2c: v2 finding flow (rollout 2026-12-08)
     shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only
     docPath: 'human-in-the-loop/useInterrupt', route: '?page=use-interrupt',
@@ -167,7 +167,7 @@ export const PAGES = definePages([
     prompt: 'Book a call with Alex about the launch.',
   },
   {
-    id: 'headless-interrupts', name: 'Headless Interrupts', videoName: 'HeadlessInterrupts',
+    id: 'headless-interrupts', look: 'b', name: 'Headless Interrupts', videoName: 'HeadlessInterrupts',
     findingFlow: 'v2', // AUTORECORDER §2c: v2 finding flow (rollout 2026-12-08)
     shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only
     docPath: 'human-in-the-loop/headless', route: '?page=headless-interrupts',
@@ -179,7 +179,7 @@ export const PAGES = definePages([
     prompt: 'Book call (the page button sends the doc message)',
   },
   {
-    id: 'governed-actions', name: 'Governed Action Approval UI', videoName: 'GovernedActions',
+    id: 'governed-actions', look: 'b', shape: 'doc', name: 'Governed Action Approval UI', videoName: 'GovernedActions',
     findingFlow: 'v2', // AUTORECORDER §2c: v2 finding flow (rollout 2026-12-08)
     docPath: 'human-in-the-loop/governed-actions', route: '?page=governed-actions',
     ideFile: 'MyCopilotApp/pages/governed-actions/src/GovernedActionTool.tsx', startLine: 1, endLine: 37,

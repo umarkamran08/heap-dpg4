@@ -1,65 +1,19 @@
 {
  "clip": "DEEPAGENTS-rn-01-Quickstart",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so, this is the quickstart for Deep Agents on React Native, and umm, there's an issue here that's already been reported."
+   "text": "Okay, this is the React Native quickstart for Deep Agents, and I'm reporting an issue."
+  },
+  {
+   "at": "evidence",
+   "text": "The agent it sets up is the built-in one, and, uh, there's no Deep Agents setup on the page."
   },
   {
    "at": "+",
-   "text": "The page walks you through the app and the runtime, but, uh, if you look at the code it gives, there's only the built-in agent with an OpenAI model."
-  },
-  {
-   "at": "+",
-   "text": "There's no Deep Agents setup anywhere on this page."
-  },
-  {
-   "at": "ide",
-   "text": "So this is my app, the package file and the entry file are straight from the quickstart."
-  },
-  {
-   "at": "+",
-   "text": "Then the runtime server, umm, which just has that built-in agent in it."
-  },
-  {
-   "at": "+",
-   "text": "And the app and the chat screen, both copied as the page has them."
-  },
-  {
-   "at": "versions",
-   "text": "And these are the versions it installed today."
-  },
-  {
-   "at": "demo",
-   "text": "Ok, let's start it on the emulator."
-  },
-  {
-   "at": "action",
-   "text": "So the app's open on the quickstart screen, umm, it's just the chat from the page with the message box at the bottom."
-  },
-  {
-   "at": "action#2",
-   "text": "I'm just asking it to say hello in one short sentence, so, uh, a Deep Agent should answer here."
-  },
-  {
-   "at": "sent",
-   "text": "Alright, sent."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, give it a sec."
-  },
-  {
-   "at": "result",
-   "text": "So it does answer, but that's the built-in OpenAI agent talking, not a Deep Agent."
-  },
-  {
-   "at": "+",
-   "text": "The page never sets up a Deep Agents agent at all, so, umm, you don't really get what the quickstart promises."
-  },
-  {
-   "at": "+",
-   "text": "Anyway, worth a look when you get a chance."
+   "text": "So please add it. Thank you."
   }
  ],
  "page": "quickstart"

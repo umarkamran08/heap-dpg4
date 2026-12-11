@@ -138,9 +138,9 @@
     {
      "text": null,
      "clip": "DEEPAGENTS-rn-01-Quickstart",
-     "loom": "https://www.loom.com/share/f13322cd6de943f49476f7068efc2870",
+     "loom": "https://www.loom.com/share/c3b45c23cce14c268cd748ce6585e5c4",
      "narration": "narration/scripts/DEEPAGENTS-rn-01-Quickstart.json",
-     "filmed": "2026-12-09"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
@@ -148,7 +148,8 @@
     "evidence": [
      {
       "text": "default: new BuiltInAgent({",
-      "caption": "Only the built-in agent; the Deep Agents setup is missing"
+      "caption": "Only the built-in agent; the Deep Agents setup is missing",
+      "select": "default: new BuiltInAgent({"
      }
     ],
     "note": [
@@ -414,9 +415,9 @@
     {
      "text": null,
      "clip": "DEEPAGENTS-rn-09-StateRendering",
-     "loom": "https://www.loom.com/share/25c520b8491946f595af88be492e62e1",
+     "loom": "https://www.loom.com/share/27aa23b4ef0f42ba871230e88323d656",
      "narration": "narration/scripts/DEEPAGENTS-rn-09-StateRendering.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
@@ -460,9 +461,9 @@
     {
      "text": null,
      "clip": "DEEPAGENTS-rn-10-SharedState",
-     "loom": "https://www.loom.com/share/5963b049028e4a78882e5c52327b7f0c",
+     "loom": "https://www.loom.com/share/d3787713dec3406c8842a95c41c4cbdd",
      "narration": "narration/scripts/DEEPAGENTS-rn-10-SharedState.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
@@ -470,7 +471,12 @@
     "evidence": [
      {
       "text": "notes?: string[];",
-      "caption": "The agent on the page never writes notes"
+      "select": "notes"
+     },
+     {
+      "text": "language: NotRequired",
+      "caption": "The agent on the page never writes notes",
+      "select": "language"
      }
     ],
     "note": [
@@ -538,17 +544,22 @@
     {
      "text": null,
      "clip": "DEEPAGENTS-rn-12-StateStreaming",
-     "loom": "https://www.loom.com/share/4a1e015cb7e244bd90b7867c39901c9b",
+     "loom": "https://www.loom.com/share/77c948e9ffb24a5b9ca0f0faf51649f7",
      "narration": "narration/scripts/DEEPAGENTS-rn-12-StateStreaming.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
     "level": 2,
     "evidence": [
      {
-      "text": "(agent.state as { document?: string } | undefined)?.document ?? \"\"",
-      "caption": "Reads document; the Deep Agents agent streams searches"
+      "text": "agent.state as { document?: string }",
+      "select": "document"
+     },
+     {
+      "text": "state_key=\"searches\"",
+      "caption": "Reads document; the Deep Agents agent streams searches",
+      "select": "searches"
      }
     ],
     "note": [
@@ -614,17 +625,22 @@
     {
      "text": null,
      "clip": "DEEPAGENTS-rn-14-HumanInTheLoop",
-     "loom": "https://www.loom.com/share/7fd76745d5b342efafe0c3ff84990a75",
+     "loom": "https://www.loom.com/share/5e92352fd5bf449087c852039689519b",
      "narration": "narration/scripts/DEEPAGENTS-rn-14-HumanInTheLoop.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
     "level": 2,
     "evidence": [
      {
-      "text": "import { useInterrupt } from \"@copilotkit/react-core/v2\";",
-      "caption": "The useInterrupt example is web React code"
+      "text": "the agent must get a yes before it sends, pays, or deletes",
+      "select": "the agent must get a yes before it sends, pays, or deletes"
+     },
+     {
+      "text": "<form onSubmit={(e) => {",
+      "caption": "The useInterrupt example is web React code",
+      "select": "<form onSubmit={(e) => {"
      }
     ],
     "note": [
@@ -660,17 +676,26 @@
     {
      "text": null,
      "clip": "DEEPAGENTS-rn-15-UseInterrupt",
-     "loom": "https://www.loom.com/share/2335847bcd904661bfc475825d454c61",
+     "loom": "https://www.loom.com/share/d9a3dcb4f4ef4312b3cbd10cc8f5c0ea",
      "narration": "narration/scripts/DEEPAGENTS-rn-15-UseInterrupt.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
     "level": 2,
     "evidence": [
      {
-      "text": "agentId: \"gen-ui-interrupt\",",
-      "caption": "The page gives no gen-ui-interrupt agent"
+      "text": "approving a payment or picking a meeting time",
+      "select": "approving a payment or picking a meeting time"
+     },
+     {
+      "text": "Not available for Langchain DeepAgents yet",
+      "select": "Not available for Langchain DeepAgents yet"
+     },
+     {
+      "text": "Pick a time for",
+      "caption": "The page gives no gen-ui-interrupt agent",
+      "select": "Pick a time for"
      }
     ],
     "note": [
@@ -706,17 +731,22 @@
     {
      "text": null,
      "clip": "DEEPAGENTS-rn-16-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/efe392cf87b049f7bcf7c0f4f020c513",
+     "loom": "https://www.loom.com/share/369ee544077740bdbe4cc45427c30970",
      "narration": "narration/scripts/DEEPAGENTS-rn-16-HeadlessInterrupts.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
     "level": 2,
     "evidence": [
      {
-      "text": "agentId: \"interrupt-headless\"",
-      "caption": "The page gives no interrupt-headless agent"
+      "text": "any view show the question and resume the run with the answer",
+      "select": "any view show the question and resume the run with the answer"
+     },
+     {
+      "text": "useAgent({ agentId: \"interrupt-headless\" })",
+      "caption": "The page gives no interrupt-headless agent",
+      "select": "useAgent({ agentId: \"interrupt-headless\" })"
      }
     ],
     "note": [
@@ -752,9 +782,9 @@
     {
      "text": null,
      "clip": "DEEPAGENTS-rn-17-GovernedActions",
-     "loom": "https://www.loom.com/share/0e5489a804a643958bdd8543f35e044b",
+     "loom": "https://www.loom.com/share/85e6fa350ced429988ad3b540ad9566b",
      "narration": "narration/scripts/DEEPAGENTS-rn-17-GovernedActions.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {

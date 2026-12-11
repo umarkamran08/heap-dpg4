@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "The problem is this interrupt headless agent, uh, there's no backend code for it on the page."
+   "text": "So any view in your app should be able to show the agent's interrupt, and resume the run with the answer."
+  },
+  {
+   "at": "evidence#2",
+   "text": "This connects to an agent called interrupt headless. But, uh, the page never gives you that agent, so there's no interrupt to show."
   },
   {
    "at": "+",
-   "text": "So please add the code for it. Thank you."
+   "text": "So please add the code for that agent. Thank you."
   }
  ]
 }

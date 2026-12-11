@@ -9,11 +9,15 @@
   },
   {
    "at": "evidence",
-   "text": "So this snippet shows notes from the agent, but, uh, the agent on this page never writes any notes."
+   "text": "So this component's supposed to read notes from the agent state and render them as a list."
+  },
+  {
+   "at": "evidence#2",
+   "text": "But the state on the agent's side only has, uh, language. Nothing ever writes notes, so the list stays empty."
   },
   {
    "at": "+",
-   "text": "Please add the code for that. Thank you."
+   "text": "Please make the two match. Thank you."
   }
  ],
  "page": "shared-state"

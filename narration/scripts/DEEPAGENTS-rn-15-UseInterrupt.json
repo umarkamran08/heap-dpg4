@@ -10,11 +10,19 @@
   },
   {
    "at": "evidence",
-   "text": "This snippet uses a gen UI interrupt agent, and, uh, the code for it isn't available for Deep Agents."
+   "text": "So the agent's supposed to interrupt the run and ask for something, like a meeting time."
+  },
+  {
+   "at": "evidence#2",
+   "text": "But for the agent that does that, uh, the page itself says, not available for Langchain Deep Agents yet."
+  },
+  {
+   "at": "evidence#3",
+   "text": "And this is the component that renders that interrupt, so it never gets one."
   },
   {
    "at": "+",
-   "text": "So please add that agent. Thank you."
+   "text": "Please make the page match what Deep Agents can do. Thank you."
   }
  ]
 }

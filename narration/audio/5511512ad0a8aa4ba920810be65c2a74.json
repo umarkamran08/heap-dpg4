@@ -1,0 +1,11 @@
+{
+ "text": "So the agent's supposed to get a yes from the user before it runs a risky action.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.613,
+ "file": "5511512ad0a8aa4ba920810be65c2a74.mp3",
+ "clip": "DEEPAGENTS-rn-14-HumanInTheLoop",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

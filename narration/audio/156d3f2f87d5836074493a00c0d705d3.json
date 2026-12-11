@@ -1,0 +1,11 @@
+{
+ "text": "So this component's supposed to read notes from the agent state and render them as a list.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.716,
+ "file": "156d3f2f87d5836074493a00c0d705d3.mp3",
+ "clip": "DEEPAGENTS-rn-10-SharedState",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

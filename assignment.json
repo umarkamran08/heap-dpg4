@@ -148,7 +148,8 @@
     "evidence": [
      {
       "text": "default: new BuiltInAgent({",
-      "caption": "Only the built-in agent; the Deep Agents setup is missing"
+      "caption": "Only the built-in agent; the Deep Agents setup is missing",
+      "select": "default: new BuiltInAgent({"
      }
     ],
     "note": [
@@ -470,7 +471,12 @@
     "evidence": [
      {
       "text": "notes?: string[];",
-      "caption": "The agent on the page never writes notes"
+      "select": "notes"
+     },
+     {
+      "text": "language: NotRequired",
+      "caption": "The agent on the page never writes notes",
+      "select": "language"
      }
     ],
     "note": [
@@ -547,8 +553,13 @@
     "level": 2,
     "evidence": [
      {
-      "text": "(agent.state as { document?: string } | undefined)?.document ?? \"\"",
-      "caption": "Reads document; the Deep Agents agent streams searches"
+      "text": "agent.state as { document?: string }",
+      "select": "document"
+     },
+     {
+      "text": "state_key=\"searches\"",
+      "caption": "Reads document; the Deep Agents agent streams searches",
+      "select": "searches"
      }
     ],
     "note": [
@@ -623,8 +634,13 @@
     "level": 2,
     "evidence": [
      {
-      "text": "import { useInterrupt } from \"@copilotkit/react-core/v2\";",
-      "caption": "The useInterrupt example is web React code"
+      "text": "the agent must get a yes before it sends, pays, or deletes",
+      "select": "the agent must get a yes before it sends, pays, or deletes"
+     },
+     {
+      "text": "<form onSubmit={(e) => {",
+      "caption": "The useInterrupt example is web React code",
+      "select": "<form onSubmit={(e) => {"
      }
     ],
     "note": [
@@ -669,8 +685,17 @@
     "level": 2,
     "evidence": [
      {
-      "text": "agentId: \"gen-ui-interrupt\",",
-      "caption": "The page gives no gen-ui-interrupt agent"
+      "text": "approving a payment or picking a meeting time",
+      "select": "approving a payment or picking a meeting time"
+     },
+     {
+      "text": "Not available for Langchain DeepAgents yet",
+      "select": "Not available for Langchain DeepAgents yet"
+     },
+     {
+      "text": "Pick a time for",
+      "caption": "The page gives no gen-ui-interrupt agent",
+      "select": "Pick a time for"
      }
     ],
     "note": [
@@ -715,8 +740,13 @@
     "level": 2,
     "evidence": [
      {
-      "text": "agentId: \"interrupt-headless\"",
-      "caption": "The page gives no interrupt-headless agent"
+      "text": "any view show the question and resume the run with the answer",
+      "select": "any view show the question and resume the run with the answer"
+     },
+     {
+      "text": "useAgent({ agentId: \"interrupt-headless\" })",
+      "caption": "The page gives no interrupt-headless agent",
+      "select": "useAgent({ agentId: \"interrupt-headless\" })"
      }
     ],
     "note": [

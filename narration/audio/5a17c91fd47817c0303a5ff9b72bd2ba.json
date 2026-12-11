@@ -1,0 +1,11 @@
+{
+ "text": "So this runtime should be hosting your Deep Agent. But the one it registers is, uh, CopilotKit's own built-in agent.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.761,
+ "file": "5a17c91fd47817c0303a5ff9b72bd2ba.mp3",
+ "clip": "DEEPAGENTS-rn-01-Quickstart",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

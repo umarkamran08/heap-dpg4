@@ -1,0 +1,11 @@
+{
+ "text": "So you can chat, but it's not with a Deep Agent. Please add that setup. Thank you.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.82,
+ "file": "a49ed06c08036f4933a6c79580a9d67f.mp3",
+ "clip": "DEEPAGENTS-rn-01-Quickstart",
+ "at": "+",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

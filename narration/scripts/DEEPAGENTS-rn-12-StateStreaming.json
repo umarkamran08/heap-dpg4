@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "So this snippet reads a document from the state, but, uh, the agent on this page only streams searches."
+   "text": "So the app's supposed to render the agent's text as it streams in, and it reads that from document in the agent state."
+  },
+  {
+   "at": "evidence#2",
+   "text": "But the agent's middleware streams into, uh, searches. So document never gets set, and that view stays empty."
   },
   {
    "at": "+",
-   "text": "Please make the two match. Thank you."
+   "text": "So please get those two to match. Thank you."
   }
  ]
 }

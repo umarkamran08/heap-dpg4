@@ -9,11 +9,15 @@
   },
   {
    "at": "evidence",
-   "text": "This snippet, uh, it's React code for the web, it's not React Native."
+   "text": "So the agent's supposed to get a yes from the user before it runs a risky action."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And the tool-based way of doing that works. But this interrupt example is, uh, web React, with a form and everything, so it won't run in React Native."
   },
   {
    "at": "+",
-   "text": "So please add the React Native version. Thank you."
+   "text": "So it's just this one step. Please add the React Native version. Thank you."
   }
  ],
  "page": "human-in-the-loop"

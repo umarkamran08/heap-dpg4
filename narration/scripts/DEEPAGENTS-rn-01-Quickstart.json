@@ -9,11 +9,11 @@
   },
   {
    "at": "evidence",
-   "text": "The agent it sets up is the built-in one, and, uh, there's no Deep Agents setup on the page."
+   "text": "So this runtime should be hosting your Deep Agent. But the one it registers is, uh, CopilotKit's own built-in agent."
   },
   {
    "at": "+",
-   "text": "So please add it. Thank you."
+   "text": "So you can chat, but it's not with a Deep Agent. Please add that setup. Thank you."
   }
  ],
  "page": "quickstart"

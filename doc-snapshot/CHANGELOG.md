@@ -2,6 +2,14 @@
 
 What each `drift.mjs --sync` took into the snapshot (newest first).
 
+## 2026-12-13 (root)
+
+- (root): LOW prose (+1 / -1)
+
+## 2026-12-13 (nav)
+
+- sidebar: added none; removed /react-native/deepagents/webmcp, /react-native/deepagents/inspector
+
 ## 2026-12-09 (webmcp, inspector)
 
 - webmcp: HIGH code, structure (+111 / -117)

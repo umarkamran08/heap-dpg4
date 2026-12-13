@@ -1,6 +1,6 @@
 {
  "root": "react-native/deepagents",
- "savedAt": "2026-12-09",
+ "savedAt": "2026-12-13",
  "pages": {
   "/react-native/deepagents/webmcp": [
    "/react-native/deepagents/frontend-tools"
@@ -26,8 +26,7 @@
   "/react-native/deepagents": [
    "/react-native/deepagents/backend/copilot-runtime",
    "/react-native/deepagents/build-with-agents",
-   "/react-native/deepagents/cli",
-   "/react-native/deepagents/inspector"
+   "/react-native/deepagents/cli"
   ],
   "/react-native/deepagents/community-frameworks": [],
   "/react-native/deepagents/telemetry": [],

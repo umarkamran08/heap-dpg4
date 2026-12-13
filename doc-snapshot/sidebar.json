@@ -1,6 +1,6 @@
 {
  "root": "react-native/deepagents",
- "savedAt": "2026-12-09",
+ "savedAt": "2026-12-13",
  "pages": [
   {
    "url": "/react-native/deepagents",
@@ -28,11 +28,6 @@
    "group": "Generative UI"
   },
   {
-   "url": "/react-native/deepagents/webmcp",
-   "name": "WebMCP",
-   "group": "Interactivity > Human-in-the-loop"
-  },
-  {
    "url": "/react-native/deepagents/multi-agent/subagents",
    "name": "Sub-agents",
    "group": "Agent capabilities"
@@ -53,6 +48,11 @@
    "group": "Basics > Chat"
   },
   {
+   "url": "/react-native/deepagents/multimodal-attachments",
+   "name": "Multimodal Attachments",
+   "group": "Basics > Custom Look and Feel"
+  },
+  {
    "url": "/react-native/deepagents/custom-look-and-feel/markdown",
    "name": "Markdown Rendering",
    "group": "Basics > Custom Look and Feel"
@@ -60,11 +60,6 @@
   {
    "url": "/react-native/deepagents/custom-look-and-feel/headless-ui",
    "name": "Headless UI",
-   "group": "Basics > Custom Look and Feel"
-  },
-  {
-   "url": "/react-native/deepagents/multimodal-attachments",
-   "name": "Multimodal Attachments",
    "group": "Basics > Custom Look and Feel"
   },
   {
@@ -166,11 +161,6 @@
    "url": "/react-native/deepagents/runtime-server-adapter",
    "name": "Deploy to any runtime",
    "group": "Backend > Runtime"
-  },
-  {
-   "url": "/react-native/deepagents/inspector",
-   "name": "Inspector",
-   "group": "Backend > Debugging"
   },
   {
    "url": "/react-native/deepagents/vs-code-extension",

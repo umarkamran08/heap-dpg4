@@ -4,7 +4,7 @@
  * The route is the mirror's query (`?page=<id>`): actions/android.actions.ts opens that page's screen
  * on the emulator (copilotqa://page/<id>) and the demo window (actions/android-mirror.ts) shows it.
  * Prompts, send labels and extra steps come from tools/probe-prompts.json at take time.
- * Not registered (N/A, no screen): WebMCP (a no-op on React Native). Sub-agents is doc-only (the page has no
+ * WebMCP was never registered (a no-op on React Native); its page is gone since 2026-12-13. Sub-agents is doc-only (the page has no
  * Deep Agents code), filmed as the doc read.
  */
 import { definePages } from '../core/types';

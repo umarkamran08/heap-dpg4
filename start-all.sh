@@ -10,6 +10,9 @@
 # Keys: backend/.env and MyCopilotApp/.env (OPENAI_API_KEY), written from 4-private/.env or by ci/write-env.sh.
 cd "$(dirname "$0")"
 mkdir -p logs
+# Every server runs in a real terminal (.qa/tools/ptyrun.cjs): logs/<name>.log plus logs/<name>.log.pty,
+# the raw terminal the recorder shows.
+PTYRUN="node $(pwd)/.qa/tools/ptyrun.cjs"
 APP=MyCopilotApp
 SDK="${ANDROID_HOME:-$LOCALAPPDATA/Android/Sdk}"
 ADB="$SDK/platform-tools/adb"
@@ -18,11 +21,11 @@ if [ -z "${NO_EMU:-}" ] && ! "$ADB" devices | grep -q "emulator-"; then
   "$SDK/emulator/emulator" -avd "${AVD:-qa_pixel}" -no-window -no-audio -no-boot-anim -no-snapshot-save > logs/emulator.log 2>&1 &
 fi
 
-(cd backend && uv run langgraph dev --host 0.0.0.0 --port 8323 --no-browser --no-reload > ../logs/agents-8323.log 2>&1) &
+(cd backend && $PTYRUN ../logs/agents-8323.log --name "uv run langgraph dev --host 0.0.0.0 --port 8323 --no-browser --no-reload" -- uv run langgraph dev --host 0.0.0.0 --port 8323 --no-browser --no-reload) &
 # Doc: export OPENAI_API_KEY=sk-... ; npx tsx server.ts
-(cd "$APP" && set -a && . ./.env && set +a && PORT=8321 npx tsx server.ts > ../logs/runtime-8321.log 2>&1) &
-(cd "$APP" && PORT=8322 npx tsx runtime/pages-server.ts > ../logs/runtime-8322.log 2>&1) &
-(cd "$APP" && npx react-native start --port 8320 > ../logs/metro-8320.log 2>&1) &
+(cd "$APP" && set -a && . ./.env && set +a && $PTYRUN ../logs/runtime-8321.log --name "npx tsx server.ts" -- PORT=8321 npx tsx server.ts) &
+(cd "$APP" && $PTYRUN ../logs/runtime-8322.log --name "npx tsx runtime/pages-server.ts" -- PORT=8322 npx tsx runtime/pages-server.ts) &
+(cd "$APP" && $PTYRUN ../logs/metro-8320.log --name "npx react-native start --port 8320" -- npx react-native start --port 8320) &
 
 if [ -z "${NO_EMU:-}" ]; then
   "$ADB" wait-for-device

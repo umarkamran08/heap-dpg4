@@ -19,6 +19,7 @@ import { voiceGate, voiceHoldMs } from '../core/voice';
 import { isFlowV2, V2_TIMING } from '../core/finding-flow';
 import { registerDocEvidence } from '../core/doc-evidence';
 import { loadFindings } from '../core/findings';
+import { typedPrompt } from '../core/prompt-style';
 import {
   appAlive, byLabel, center, dump, inputText, isRedbox, openDeepLink, screencap, sh, tapXY, texts, withDeviceLock,
   type UiNode,
@@ -267,12 +268,12 @@ async function runStep(page: Page | null, step: ThenStep, ctx: ActionContext): P
 }
 
 /** tools/probe-prompts.json, read per take so edits apply without a restart. */
-export function promptFor(root: string, config: Pick<PageRecordConfig, 'id' | 'prompt'>): PromptCfg {
+export function promptFor(root: string, config: Pick<PageRecordConfig, 'id' | 'prompt' | 'exactPrompt'>): PromptCfg {
   const file = join(root, 'tools', 'probe-prompts.json');
   let all: Record<string, PromptCfg> = {};
   try { if (existsSync(file)) all = JSON.parse(readFileSync(file, 'utf8')); } catch {}
   const p = all[config.id] ?? {};
-  return { ...p, prompt: p.prompt ?? config.prompt, tap: p.tap ?? '↑' };
+  return { ...p, prompt: p.prompt ? typedPrompt(p.prompt, config) : config.prompt, tap: p.tap ?? '↑' };
 }
 
 /**
@@ -332,7 +333,7 @@ export async function prepareDemo(config: Pick<PageRecordConfig, 'id'>, root: st
  * The Android take: deep link, prompt, send, settle, optional follow-up steps. `page` is the recorder's
  * browser page (cursor on the mirror) or null (probe). The device lock is held for the whole demo.
  */
-export async function runAndroidChat(page: Page | null, config: Pick<PageRecordConfig, 'id' | 'prompt'>, root: string, ctx: ActionContext): Promise<AndroidOutcome> {
+export async function runAndroidChat(page: Page | null, config: Pick<PageRecordConfig, 'id' | 'prompt' | 'exactPrompt'>, root: string, ctx: ActionContext): Promise<AndroidOutcome> {
   return withDeviceLock(root, async () => {
     const cfg = promptFor(root, config);
     const timeoutMs = (cfg.timeout ?? 120) * 1000;

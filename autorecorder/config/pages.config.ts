@@ -116,7 +116,8 @@ export const PAGES = definePages([
     prompt: 'Remember that I like hiking.',
   },
   {
-    id: 'rendering-in-app', name: 'Render agent state in your app', videoName: 'RenderingInApp',
+    id: 'rendering-in-app', look: 'b', shape: 'doc', findingFlow: 'v2', // AUTORECORDER §2b shape A: doc + evidence only
+    name: 'Render agent state in your app', videoName: 'RenderingInApp',
     docPath: 'shared-state/rendering-in-app', route: '?page=rendering-in-app',
     ideFile: 'MyCopilotApp/pages/rendering-in-app/src/TaskBoard.tsx', startLine: 1, endLine: 59,
     extraTabs: [

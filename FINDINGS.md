@@ -52,6 +52,14 @@ Stack: `@copilotkit/react-native` 1.93.1, `@copilotkit/runtime` 1.93.1 (npm late
 **#3** The React Native `NotesCard` renders `state.notes`, but the page's Deep Agent only declares and exposes `language` and has no tool or step that writes `notes`; the code that reads and writes `language` is web code (`ui/app/page.tsx`, `@copilotkit/react-core/v2`, `<div>` / `<button>`), introduced with "Deep Agents has no live demo on this page yet".
 - **Result:** asked to remember something, the agent answers in the chat and `NotesCard` stays empty.
 
+### [Render agent state in your app](https://docs.copilotkit.ai/react-native/deepagents/shared-state/rendering-in-app)
+
+**Dev blockers**
+
+**#19** The page is frontend only: nothing tells the Deep Agents agent how to add a task to the board.
+- **Doc:** "Ask the agent to add a task called "Write the launch post". A new item appears on the board." / "Each time the agent changes its state, whether from a tool call, a step in your agent, ..."
+- **Result:** the page shows only `TaskBoard.tsx` and `App.tsx`. No agent tool, state setup or Deep Agents code that writes `items` (the linked Shared State page's agent only has `language`), so the reader has to guess the whole agent side.
+
 ### [State Streaming](https://docs.copilotkit.ai/react-native/deepagents/shared-state/streaming)
 
 **Dev blockers**

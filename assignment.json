@@ -494,10 +494,12 @@
    "child": true,
    "docPath": "shared-state/rendering-in-app",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
+   "status": "❌",
+   "findings": [
+    19
+   ],
    "notes": [
-    "Working (now working: the agent answers from the current board state)."
+    "Issue: frontend only, nothing on the page for the Deep Agents agent to add a task to the board."
    ],
    "block": null,
    "review": {
@@ -512,10 +514,30 @@
      "text": null,
      "clip": "DEEPAGENTS-rn-11-RenderingInApp",
      "loom": "https://www.loom.com/share/92c54483e1a346e4b7e312d06ee2c69a",
-     "narration": null,
+     "narration": "narration/scripts/DEEPAGENTS-rn-11-RenderingInApp.json",
      "filmed": "2026-12-21"
     }
-   ]
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "Ask the agent to add a task called \"Write the launch post\". A new item appears on the board.",
+      "select": "A new item appears on the board."
+     },
+     {
+      "text": "Each time the agent changes its state, whether from a tool call, a step in your agent",
+      "select": "whether from a tool call, a step in your agent",
+      "caption": "No agent tool or Deep Agents setup on the page writes the board's items (FINDINGS.md #19)"
+     }
+    ],
+    "note": [
+     "page says ask the agent to add a task and a new item appears on the board",
+     "it says a tool call or a step in ur agent changes the state",
+     "but the page only has the react native side, board and chat",
+     "no tool or setup for the deep agent, so u dont know what ur agent needs"
+    ]
+   }
   },
   {
    "id": "state-streaming",

@@ -9,11 +9,11 @@
   },
   {
    "at": "evidence",
-   "text": "The agent code here is, uh, for LangChain Python, it's not a Deep Agents one."
+   "text": "So for the interrupt way, it only gives you this tool. But, uh, the agent it goes into isn't on the page."
   },
   {
    "at": "+",
-   "text": "So please add the Deep Agents version. Thank you."
+   "text": "So please add that agent too. Thank you."
   }
  ],
  "page": "governed-actions"

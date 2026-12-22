@@ -8,7 +8,7 @@ Stack: `@copilotkit/react-native` 1.93.1, `@copilotkit/runtime` 1.93.1 (npm late
 
 **Dev blockers**
 
-**#1** Already reported (quickstart works on the built-in agent, Deep Agents setup missing). The quickstart never connects a Deep Agent: `server.ts` registers CopilotKit's built-in agent (`BuiltInAgent`, `openai:gpt-6-luna`), and no React Native Deep Agents page shows how to serve a Deep Agent (a LangGraph deployment / `langgraph.json`, or an AG-UI endpoint) or register it in the runtime.
+**#1** Already reported (quickstart works on the built-in agent, Deep Agents setup missing). The quickstart never connects a Deep Agent: `server.ts` registers CopilotKit's built-in agent (`BuiltInAgent`, `openai:gpt-6-luna`), and there is no framework-specific React Native wiring: no Deep Agents setup shows how to serve the agent (`langgraph.json` or an AG-UI endpoint) and register it. The linked Copilot Runtime page only has the generic `new HttpAgent({ url })`.
 - **Result:** following the page gives a chat that talks to the built-in agent, never to a Deep Agent; every guide page's `create_deep_agent(...)` needs that wiring, which the reader has to work out alone.
 - **Confirmed by harness:** `backend/langgraph.json` + `langgraph dev` (`ADDED:`) and `MyCopilotApp/runtime/pages-server.ts` (`ADDED:`, `LangGraphAgent` from `@ag-ui/langgraph`) serve the guide pages' agents.
 
@@ -68,7 +68,7 @@ Stack: `@copilotkit/react-native` 1.93.1, `@copilotkit/runtime` 1.93.1 (npm late
 
 **Dev blockers**
 
-**#12** Already reported. HITL Overview: the `useInterrupt` steps' frontend is web code (`app/page.tsx`, `<form>`); `useHumanInTheLoop` needs only an agent with `CopilotKitMiddleware`, which the page describes but whose `agent.py` is the interrupt agent (the harness uses the Frontend Tools agent).
+**#12** Already reported. HITL Overview: the `useInterrupt` steps' frontend is web code (`app/page.tsx`, `<form>`), while the React Native version (`MeetingChat.tsx`) is only on the linked Pausing the Agent for Input page; `useHumanInTheLoop` needs only an agent with `CopilotKitMiddleware`, which the page describes but whose `agent.py` is the interrupt agent (the harness uses the Frontend Tools agent).
 
 ### [Pausing the Agent for Input](https://docs.copilotkit.ai/react-native/deepagents/human-in-the-loop/useInterrupt)
 
@@ -88,7 +88,7 @@ Stack: `@copilotkit/react-native` 1.93.1, `@copilotkit/runtime` 1.93.1 (npm late
 
 **Dev blockers**
 
-**#14** Already reported. The interrupt path's only agent is LangChain Python ("In a LangChain Python agent"; said "LangGraph" until the 2026-12-04 doc rename); the page is run with its `useHumanInTheLoop` path on the quickstart agent. The server example is LangChain Python (`from langchain_core.tools import tool`), not Deep Agents.
+**#14** Already reported. The interrupt path's server example is only the `send_email` tool: the agent around it is not shown, and `deliver_email` is left to the reader. The tool itself is fine for Deep Agents (their pages pass `@tool` functions to `create_deep_agent(tools=[...])`). The page is run with its `useHumanInTheLoop` path on the quickstart agent.
 
 ### [Sub-agents](https://docs.copilotkit.ai/react-native/deepagents/multi-agent/subagents)
 

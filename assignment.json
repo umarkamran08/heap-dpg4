@@ -611,7 +611,7 @@
     12
    ],
    "notes": [
-    "Issue: works with useHumanInTheLoop; the useInterrupt example is web React code."
+    "Issue: works with useHumanInTheLoop; the useInterrupt step here is web React code (React Native code is on the linked Pausing the Agent for Input page)."
    ],
    "block": null,
    "review": {
@@ -645,7 +645,7 @@
     ],
     "note": [
      "useHumanInTheLoop works",
-     "useInterrupt step is web react code, app page tsx with a form"
+     "useInterrupt step here is web react code, app page tsx with a form, the react native one is on the linked pausing the agent page"
     ]
    }
   },
@@ -768,7 +768,7 @@
     14
    ],
    "notes": [
-    "Issue: works with useHumanInTheLoop; the interrupt server example is LangChain Python code."
+    "Issue: works with useHumanInTheLoop; for the interrupt way the page shows only the tool, not the agent it goes into."
    ],
    "block": null,
    "review": {
@@ -792,12 +792,12 @@
     "evidence": [
      {
       "text": "from langchain_core.tools import tool\nfrom langgraph.types import interrupt",
-      "caption": "The only agent snippet is LangChain Python, not Deep Agents"
+      "caption": "Only the send_email tool is shown, not the agent that uses it"
      }
     ],
     "note": [
      "approval card works with useHumanInTheLoop",
-     "interrupt path only has langchain python server code"
+     "interrupt way only shows the send_email tool, not the agent it goes into"
     ]
    }
   },

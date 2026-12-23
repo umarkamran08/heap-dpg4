@@ -13,7 +13,8 @@
   },
   "headless-ui": {
     "prompt": "What can you help me with? Answer in two sentences.",
-    "tap": "Send"
+    "tap": "Send",
+    "hideKeyboardBeforeSend": true
   },
   "multimodal": {
     "prompt": "What is in this image?",
@@ -130,7 +131,8 @@
   "agent-readonly": {
     "prompt": "What is my name?",
     "tap": "↑",
-    "expect": "Alex"
+    "expect": "Alex",
+    "hideKeyboardBeforeSend": true
   },
   "human-in-the-loop": {
     "prompt": "Book a meeting with Alex about the launch.",

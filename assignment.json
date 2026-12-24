@@ -526,12 +526,23 @@
     "evidence": [
      {
       "text": "Ask the agent to add a task called \"Write the launch post\". A new item appears on the board.",
-      "select": "A new item appears on the board."
+      "select": "A new item appears on the board.",
+      "caption": "The promise"
+     },
+     {
+      "text": "language: NotRequired[Literal[\"english\", \"spanish\"]]",
+      "select": "language: NotRequired[Literal[\"english\", \"spanish\"]]",
+      "page": "shared-state",
+      "caption": "The Shared State page's agent only has language (FINDINGS.md #19)"
      },
      {
       "text": "Each time the agent changes its state, whether from a tool call, a step in your agent",
       "select": "whether from a tool call, a step in your agent",
-      "caption": "No agent tool or Deep Agents setup on the page writes the board's items (FINDINGS.md #19)"
+      "caption": "Back: no agent tool or Deep Agents setup here writes the items",
+      "endAt": {
+       "text": "Each time the agent changes its state, whether from a tool call, a step in your agent",
+       "pointBelow": true
+      }
      }
     ],
     "note": [
@@ -711,17 +722,23 @@
     "level": 2,
     "evidence": [
      {
-      "text": "approving a payment or picking a meeting time",
-      "select": "approving a payment or picking a meeting time"
+      "text": "name = interrupt(\"Before we start, what would you like to call me?\")",
+      "select": "what would you like to call me?",
+      "caption": "The page's only Deep Agents agent asks for its own name (FINDINGS.md #5)"
      },
      {
       "text": "Not available for Langchain DeepAgents yet",
-      "select": "Not available for Langchain DeepAgents yet"
+      "select": "Not available for Langchain DeepAgents yet",
+      "caption": "The meeting agent is not there for Deep Agents"
      },
      {
       "text": "Pick a time for",
-      "caption": "The page gives no gen-ui-interrupt agent",
-      "select": "Pick a time for"
+      "select": "Pick a time for",
+      "caption": "The React Native component is for the meeting agent",
+      "endAt": {
+       "text": "Ask the agent to book a call. The picker appears in the chat.",
+       "pointBelow": true
+      }
      }
     ],
     "note": [

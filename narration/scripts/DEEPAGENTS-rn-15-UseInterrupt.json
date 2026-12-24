@@ -6,23 +6,23 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Okay, this is the Pausing the Agent for Input page, Deep Agents on React Native, and I'm reporting an issue."
+   "text": "This is the Pausing the Agent for Input page, Deep Agents on React Native, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "So the agent's supposed to interrupt the run and ask for something, like a meeting time."
+   "text": "So the agent should pause and ask you something. This Deep Agents one asks what you'd like to call it."
   },
   {
    "at": "evidence#2",
-   "text": "But for the agent that does that, uh, the page itself says, not available for Langchain Deep Agents yet."
+   "text": "The other agent books meetings, and, uh, that one's not available for Deep Agents yet."
   },
   {
    "at": "evidence#3",
-   "text": "And this is the component that renders that interrupt, so it never gets a meeting request."
+   "text": "But the React Native component is made for that one. It's a meeting time picker."
   },
   {
    "at": "+",
-   "text": "Please make the page match what Deep Agents can do. Thank you."
+   "text": "So they don't fit together. Please add a React Native component for the name question. Thank you."
   }
  ]
 }

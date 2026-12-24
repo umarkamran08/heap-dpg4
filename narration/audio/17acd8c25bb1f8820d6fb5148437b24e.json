@@ -1,0 +1,11 @@
+{
+ "text": "The other agent books meetings, and, uh, that one's not available for Deep Agents yet.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.8,
+ "file": "17acd8c25bb1f8820d6fb5148437b24e.mp3",
+ "clip": "DEEPAGENTS-rn-15-UseInterrupt",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

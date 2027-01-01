@@ -558,7 +558,7 @@
     4
    ],
    "notes": [
-    "Issue: agent streams searches, the view reads document."
+    "Note: page says \"Not available for Langchain DeepAgents yet\"."
    ],
    "block": null,
    "review": {
@@ -568,33 +568,7 @@
    },
    "added": "2026-12-01",
    "probed": false,
-   "links": [
-    {
-     "text": null,
-     "clip": "DEEPAGENTS-rn-12-StateStreaming",
-     "loom": "https://www.loom.com/share/56dbea6b1bd94b68b6fb12382086f1cc",
-     "narration": "narration/scripts/DEEPAGENTS-rn-12-StateStreaming.json",
-     "filmed": "2026-12-31"
-    }
-   ],
-   "finding": {
-    "level": 2,
-    "evidence": [
-     {
-      "text": "agent.state as { document?: string }",
-      "select": "document"
-     },
-     {
-      "text": "state_key=\"searches\"",
-      "caption": "Reads document; the Deep Agents agent streams searches",
-      "select": "searches"
-     }
-    ],
-    "note": [
-     "document text should grow on screen while the agent writes",
-     "the matching backend is not available for deep agents"
-    ]
-   }
+   "links": []
   },
   {
    "id": "agent-readonly",
@@ -690,7 +664,7 @@
     5
    ],
    "notes": [
-    "Issue: schedule_meeting backend not available for Deep Agents; the only agent asks for its own name."
+    "Note: page says \"Not available for Langchain DeepAgents yet\"."
    ],
    "block": null,
    "review": {
@@ -700,43 +674,7 @@
    },
    "added": "2026-12-01",
    "probed": false,
-   "links": [
-    {
-     "text": null,
-     "clip": "DEEPAGENTS-rn-15-UseInterrupt",
-     "loom": "https://www.loom.com/share/a994a86f2b734625a11d01f4e482477b",
-     "narration": "narration/scripts/DEEPAGENTS-rn-15-UseInterrupt.json",
-     "filmed": "2026-12-31"
-    }
-   ],
-   "finding": {
-    "level": 2,
-    "evidence": [
-     {
-      "text": "name = interrupt(\"Before we start, what would you like to call me?\")",
-      "select": "what would you like to call me?",
-      "caption": "The page's only Deep Agents agent asks for its own name (FINDINGS.md #5)"
-     },
-     {
-      "text": "Not available for Langchain DeepAgents yet",
-      "select": "Not available for Langchain DeepAgents yet",
-      "caption": "The meeting agent is not there for Deep Agents"
-     },
-     {
-      "text": "Pick a time for",
-      "select": "Pick a time for",
-      "caption": "The React Native component is for the meeting agent",
-      "endAt": {
-       "text": "Ask the agent to book a call. The picker appears in the chat.",
-       "pointBelow": true
-      }
-     }
-    ],
-    "note": [
-     "picker should book a call and the agent confirms the time",
-     "the schedule meeting backend is not available for deep agents"
-    ]
-   }
+   "links": []
   },
   {
    "id": "headless-interrupts",
